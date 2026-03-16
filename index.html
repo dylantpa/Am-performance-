@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AM performance- Site Web</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        header { background: #ff0000; color: black; padding: 1rem 0; text-align: center; }
+        nav { background: #000000; padding: 1rem; }
+        nav ul { list-style: none; display: flex; justify-content: center; }
+        nav li { margin: 0 1rem; }
+        nav a { text-decoration: none; color: #333; font-weight: bold; }
+        .hero { background: #ff0000; color: black; text-align: center; padding: 4rem 2rem; }
+        .section { padding: 3rem 2rem; max-width: 1200px; margin: auto; }
+        .services { background: #000000; }
+        .service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 2rem; }
+        .service { text-align: center; padding: 1.5rem; background: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .contact { background: #ff0000; color: black; text-align: center; }
+        footer { background: #333; color: white; text-align: center; padding: 1rem; }
+        button { background: #28a745; color: red; padding: 0.8rem 1.5rem; border: none; border-radius: 5px; cursor: pointer; font-size: 1rem; }
+        button:hover { background: #218838; }
+        @media (max-width: 768px) { nav ul { flex-direction: column; } }
+    </style>
+</head>
+<body>
+    <header>
+  <img src="logo.png" alt="Logo AM performance 987" style="width:200px; margin-bottom:1re;">
+
+   
+
+
+        <h1>AM performance 987 </h1>
+        <p> "La mobilité fait avancer le monde"</p>
+
+    <nav>
+        <ul>
+            <li><a href="#accueil"></a></li>
+            <li><a href="#services">           MÉCANIQUE GÉNÉRALE AUTO ET MOTO</a></li>
+            <li><a href="#a-propos"></a></li>
+            <li><a href="#contact"></a></li>
+        </ul>
+    </nav>
+    
+    <section id="accueil" class="hero">
+        <h2>Bienvenue !</h2>
+        <p>Découvrez nos services adaptés à vos besoins. Contactez-nous dès aujourd'hui.</p>
+        <button onclick="document.getElementById('contact').scrollIntoView()">Demander un devis</button>
+    </section>
+    
+    <section id="services" class="section services">
+        <h2>Nos Services</h2>
+        <div class="service-grid">
+            <div class="service">
+                <h3>Service 1</h3>
+                <p>mecanique rapide, freinage, vidange, entretien</p>
+            </div>
+            <div class="service">
+                <h3>Service 2</h3>
+                <p>diagnostique, codage, programmation </p>
+            </div>
+            <div class="service">
+                <h3>Service 3</h3>
+                <p>peinture carrosserie, rénovation interieur et extérieur, nettoyage </p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="a-propos" class="section">
+        <h2>À propos</h2>
+        <p>Nous sommes une équipe soudée, passionnée par la mécanique automobile et motocycliste. Chaque véhicule est pour nous un projet unique : nous mettons la même attention, la même rigueur et la même passion dans l’entretien, la réparation ou la préparation. Notre objectif est simple : offrir un travail fiable, soigné et honnête, pour que chaque client reparte en confiance.</p>
+    </section>
+    
+    <section id="contact" class="section contact">
+        <h2>Contactez-nous</h2>
+        <p>Email : deepessst@gmail.com | Téléphone : +69887321280</p>
+        <form style="max-width: 500px; margin: auto;">
+            <input type="text" placeholder="Votre nom" style="width: 100%; padding: 0.8rem; margin: 0.5rem 0; border-radius: 5px; border: 1px solid #ccc;">
+            <input type="email" placeholder="Votre email" style="width: 100%; padding: 0.8rem; margin: 0.5rem 0; border-radius: 5px; border: 1px solid #ccc;">
+            <textarea placeholder="Votre message" rows="5" style="width: 100%; padding: 0.8rem; margin: 0.5rem 0; border-radius: 5px; border: 1px solid #ccc;"></textarea>
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+    
+    <footer>
+        <p>&copy; 2026 AM performance 987. Tous droits réservés.</p>
+    </footer>
+    <script>
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Message envoyé !');
+        });
+    </script>
+</body>
+	</html>
